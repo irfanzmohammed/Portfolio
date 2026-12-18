@@ -25,7 +25,7 @@ const itemVariants = {
 };
 
 const Links = () => {
-  const items = ["Homepage", "Tech Stack", "Projects", "Contact",];
+  const items = ["Homepage", "Tech Stack", "Projects","Experience", "Contact",];
 
   return (
     <motion.div className="links" variants={variants}>

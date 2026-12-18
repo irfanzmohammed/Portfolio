@@ -7,6 +7,7 @@ import Navbar from "./components/navbar/Navbar";
 import Parallax from "./components/parallax/Parallax";
 import Portfolio from "./components/portfolio/Portfolio";
 import Services from "./components/services/Services";
+import Experience from "./components/Experience/Experience";
 
 const App = () => {
   return (
@@ -25,8 +26,13 @@ const App = () => {
       <section id="Projects">
         <Parallax type="Projects" />
       </section>
-      
       <Portfolio />
+      <section id="Experience">
+        <Parallax type="Experience" />
+      </section>
+      <section>
+        <Experience />
+      </section>
       <section id="Contact">
         <Contact />
       </section>
